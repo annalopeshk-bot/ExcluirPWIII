@@ -1,17 +1,17 @@
-﻿@model Livro
+﻿@model Animal
 @{
     ViewData["Title"] = 
             ViewBag.TipoTela == "Criar"
-            ? "Cadastrar Livro"
-            : "Editar Livro";
+            ? "Cadastrar Animal"
+            : "Editar Animal";
 }
 
 <div class="text-center">
     <h1 class="display-4">
         @(
             ViewBag.TipoTela == "Criar" 
-            ? "Cadastrar Livro" 
-            : "Editar Livro"
+            ? "Cadastrar Animal" 
+            : "Editar Animal"
         )
     </h1>
 </div>
@@ -26,34 +26,46 @@
 >
     <input type="hidden" asp-for="Id" />
     <div class="mb-3">
-        <label for="titulo" class="form-label">Título</label>
-        <input type="text" asp-for="Titulo" class="form-control"
-            placeholder="Digite o título do livro"
+        <label for="nome" class="form-label">Nome</label>
+        <input type="text" asp-for="Nome" class="form-control"
+            placeholder="Digite o nome do animal"
         />
     </div>
 
     <div class="mb-3">
-        <label for="autor" class="form-label">Autor</label>
-        <input type="text" asp-for="Autor" class="form-control"
-               placeholder="Digite o autor do livro" />
+        <label for="Raca" class="form-label">Raça</label>
+        <input type="text" asp-for="Raca" class="form-control"
+               placeholder="Digite a raça do animal" />
     </div>
 
     <div class="mb-3">
-        <label for="genero" class="form-label">Gênero</label>
-        <input type="text" asp-for="Genero" class="form-control"
-               placeholder="Digite o gênero do livro" />
+        <label for="Sexo" class="form-label">Sexo</label>
+        <input type="text" asp-for="Sexo" class="form-control"
+               placeholder="Digite se o bichinho é um macho ou uma fêmea" />
     </div>
 
     <div class="mb-3">
-        <label for="anoPublicacao" class="form-label">Ano de Publicação</label>
-        <input type="text" asp-for="AnoPublicacao" class="form-control"
-               placeholder="Digite o ano de publicação do livro" />
+        <label for="Porte" class="form-label">Porte</label>
+        <input type="text" asp-for="Porte" class="form-control"
+               placeholder="Digite o porte do animal" />
     </div>
 
     <div class="mb-3">
-        <label for="capaUrl" class="form-label">URL da Capa</label>
-        <input type="text" asp-for="CapaUrl" class="form-control"
-               placeholder="Digite a URL da capa do livro" />
+        <label for="Idade" class="form-label">Idade</label>
+        <input type="text" asp-for="Idade" class="form-control"
+               placeholder="Digite a idade do animal" />
+    </div>
+
+    <div class="mb-3">
+        <label for="Grupo" class="form-label">Grupo</label>
+        <input type="text" asp-for="Grupo" class="form-control"
+               placeholder="Digite se o animal é um canino ou um felino" />
+    </div>
+
+    <div class="mb-3">
+        <label for="FotoUrl" class="form-label">URL da foto do animal</label>
+        <input type="text" asp-for="FotoUrl" class="form-control"
+               placeholder="Digite a URL da foto do animal" />
     </div>
 
     <button
@@ -63,7 +75,7 @@
     </button>
     <a
         class="btn btn-secondary d-block w-100 mb-3"
-        asp-controller="Livro"
+        asp-controller="Animal"
         asp-action="Index"
     >
         Voltar

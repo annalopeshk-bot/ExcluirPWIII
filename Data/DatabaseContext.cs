@@ -8,6 +8,6 @@ namespace ProjetoCadastroMVC.Data
     {
         public DatabaseContext(DbContextOptions<DatabaseContext> options) : base(options) { }
 
-        public DbSet<Livro> Livros { get; set; }
+        public DbSet<Animal> Animais { get; set; }
     }
 }
