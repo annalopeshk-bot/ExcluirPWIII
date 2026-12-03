@@ -16,7 +16,7 @@ builder.Services.AddDbContext<DatabaseContext>(options =>
         ServerVersion.AutoDetect(connectionString))
 );
 
-builder.Services.AddScoped<ILivroRepository, LivroRepository>();
+builder.Services.AddScoped<IAnimalRepository, AnimalRepository>();
 
 var app = builder.Build();
 

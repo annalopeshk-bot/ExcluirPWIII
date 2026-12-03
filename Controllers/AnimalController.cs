@@ -6,11 +6,11 @@ namespace ProjetoCadastroMVC.Controllers
 {
     public class AnimalController : Controller
     {
-        private readonly IAnimalRepository livroRep;
+        private readonly IAnimalRepository animalRep;
 
         public AnimalController(IAnimalRepository animalReposi)
         {
-            AnimalRep = animalReposi;
+            animalRep = animalReposi;
         }
 
         public IActionResult Index()
