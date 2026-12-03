@@ -21,7 +21,7 @@ namespace ProjetoCadastroMVC.Migrations
 
             MySqlModelBuilderExtensions.AutoIncrementColumns(modelBuilder);
 
-            modelBuilder.Entity("ProjetoCadastroMVC.Models.Livro", b =>
+            modelBuilder.Entity("ProjetoCadastroMVC.Models.Animal", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -29,24 +29,30 @@ namespace ProjetoCadastroMVC.Migrations
 
                     MySqlPropertyBuilderExtensions.UseMySqlIdentityColumn(b.Property<int>("Id"));
 
-                    b.Property<int>("AnoPublicacao")
+                    b.Property<string>("FotoUrl")
+                        .HasColumnType("longtext");
+
+                    b.Property<string>("Grupo")
+                        .HasColumnType("longtext");
+
+                    b.Property<int>("Idade")
                         .HasColumnType("int");
 
-                    b.Property<string>("Autor")
+                    b.Property<string>("Nome")
                         .HasColumnType("longtext");
 
-                    b.Property<string>("CapaUrl")
+                    b.Property<string>("Porte")
                         .HasColumnType("longtext");
 
-                    b.Property<string>("Genero")
+                    b.Property<string>("Raca")
                         .HasColumnType("longtext");
 
-                    b.Property<string>("Titulo")
+                    b.Property<string>("Sexo")
                         .HasColumnType("longtext");
 
                     b.HasKey("Id");
 
-                    b.ToTable("Livros");
+                    b.ToTable("Animais");
                 });
 #pragma warning restore 612, 618
         }
